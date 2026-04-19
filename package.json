@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.11.2",
+    "@supabase/supabase-js": "^2.103.3",
+    "react-native-reanimated": "^4.3.0",
+    "react-native-svg": "^15.15.4",
+    "react-navigation": "^5.0.0",
+    "react-redux": "^9.2.0"
+  }
+}
